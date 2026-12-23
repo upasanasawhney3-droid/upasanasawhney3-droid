@@ -9,6 +9,7 @@ I build AI assistants that answer from real data and **say when they don't know*
 | Project | What it does | Built with |
 |---|---|---|
 | **AI network monitoring** | Answers questions about live devices and alerts, and suggests fixes | TypeScript, React, Node.js, MongoDB, Ollama |
+| **AI finance dashboard** | Turns expense and finance reports into charts and AI insights, and holds back AI statements whose numbers don't match | Python, Streamlit, PostgreSQL, Ollama |
 | **RAG document assistant** | Answers questions from PDFs, using only what the document says | Python, NVIDIA Nemotron, LanceDB |
 | **Visitor management app** | Registers visitors with a photo and emails their host | React, TypeScript, Express |
 
@@ -31,7 +32,10 @@ flowchart LR
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![Node.js](https://img.shields.io/badge/Node.js-3C873A?style=flat-square&logo=nodedotjs&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-13804A?style=flat-square&logo=mongodb&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-C93A3A?style=flat-square&logo=streamlit&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-1D63ED?style=flat-square&logo=docker&logoColor=white)
 ![Ollama](https://img.shields.io/badge/Ollama-222222?style=flat-square&logo=ollama&logoColor=white)
 ![NVIDIA](https://img.shields.io/badge/NVIDIA_Nemotron-5A8F00?style=flat-square&logo=nvidia&logoColor=white)
 ![LanceDB](https://img.shields.io/badge/LanceDB-6B4FBB?style=flat-square)
