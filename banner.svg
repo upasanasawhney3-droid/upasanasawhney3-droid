@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" role="img" aria-label="Upasana Sawhney, AI Engineer: RAG, LLM applications and AI for networks">
+<style>
+.t{font-family:'Segoe UI',Helvetica,Arial,sans-serif}
+.l{stroke:#2f6f9f;stroke-width:1.5;fill:none}
+.f{stroke:#5ee0c5;stroke-width:2.5;fill:none;stroke-linecap:round;stroke-dasharray:14 186;animation:m 4s linear infinite}
+.p{animation:g 3s ease-in-out infinite}
+@keyframes m{to{stroke-dashoffset:-200}}
+@keyframes g{50%{opacity:.45}}
+@media (prefers-reduced-motion:reduce){.f,.p{animation:none}}
+</style>
+<rect width="1200" height="320" rx="16" fill="#0c1b2a"/>
+<g class="t">
+<text x="70" y="135" font-size="58" font-weight="700" fill="#fff">Upasana Sawhney</text>
+<text x="72" y="184" font-size="28" fill="#5ee0c5">AI Engineer</text>
+<text x="72" y="228" font-size="21" fill="#b5c7d8">RAG  ·  LLM applications  ·  AI for networks</text>
+</g>
+<g class="l"><path id="a" d="M750 90L880 160"/><path d="M750 230L880 160"/><path d="M880 160L1010 80"/><path d="M880 160L1010 160"/><path d="M880 160L1010 240"/><path d="M1010 80L1120 160"/><path d="M1010 160L1120 160"/><path d="M1010 240L1120 160"/></g>
+<g class="f"><path d="M750 90L880 160L1010 80L1120 160"/><path d="M750 230L880 160L1010 240L1120 160" style="animation-delay:-2s"/></g>
+<g fill="#0c1b2a" stroke="#7fb8e0" stroke-width="3"><circle cx="750" cy="90" r="14"/><circle cx="750" cy="230" r="14"/><circle cx="1010" cy="80" r="14"/><circle cx="1010" cy="160" r="14"/><circle cx="1010" cy="240" r="14"/></g>
+<circle class="p" cx="880" cy="160" r="26" fill="#5ee0c5"/><circle class="p" cx="1120" cy="160" r="20" fill="#7fb8e0" style="animation-delay:-1.5s"/>
+<text class="t" x="880" y="167" font-size="19" font-weight="700" text-anchor="middle" fill="#0c1b2a">AI</text>
+</svg>
